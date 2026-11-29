@@ -6,7 +6,7 @@ I made this project because I already have the drones and all the parts are loos
 
 ## How I made it
 I used Fusion360 to make this model, and the only problem that arose was that I thought the magnets I had were a different size then they actually are, so there's two versions now!
-![Model in Fusion360]([Images/model-in-fusion.png](https://raw.githubusercontent.com/SoarinVandenBerg/Drone-Flying-Kit/main/Images/model-in-fusion.png))
+![Model in Fusion360](https://raw.githubusercontent.com/SoarinVandenBerg/Drone-Flying-Kit/main/Images/model-in-fusion.png)
 
 ## How to set this up for yourself!
 ### To set one up for yourself, you'll need:
