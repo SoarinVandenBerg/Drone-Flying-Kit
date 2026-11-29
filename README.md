@@ -19,7 +19,7 @@ I used Fusion360 to make this model, and the only problem that arose was that I 
 Printing is pretty straightforward, just pick if you want a grated lid (easier to land the drone on, and see in the box), or a normal one. Then pick if you want to print the 3x2mm or 6x2mm magnet version, and print out the two parts! The targets file is 3 targets, small, medium, and large that overlap for easy storage! They're the same size as the 6x2mm box when put together.
 
 Here's an example of the one I made!
-![Drone Box](drone-box.png)
+![Drone Box](https://raw.githubusercontent.com/SoarinVandenBerg/Drone-Flying-Kit/main/Images/drone-box.png)
 
 ## Print the parts with these settings:
 -A nozzle size of 0.4 or smaller\
