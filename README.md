@@ -16,7 +16,7 @@ I used Fusion360 to make this model, and the only problem that arose was that I 
 -(8x) 6x2 or 3x2mm magnets
 
 ## How to figure out what parts you want to print:
-Printing is pretty straightforward, just pick if you want a grated lid (easier to land the drone on, and see in the box), or a normal one. Then pick if you want to print the 3x2mm or 6x2mm magnet version, and print out the two parts!
+Printing is pretty straightforward, just pick if you want a grated lid (easier to land the drone on, and see in the box), or a normal one. Then pick if you want to print the 3x2mm or 6x2mm magnet version, and print out the two parts! The targets file is 3 targets, small, medium, and large that overlap for easy storage! They're the same size as the 6x2mm box when put together.
 
 Here's an example of the one I made!
 ![Drone Box](drone-box.png)
@@ -24,7 +24,7 @@ Here's an example of the one I made!
 ## Print the parts with these settings:
 -A nozzle size of 0.4 or smaller\
 -Infill of 10% or higher\
--No supports\
+-Supports at 75 degrees necessary with target file\
 -Make sure the holes are facing up
 
 ## Bill of Materials with Modular Pricing
@@ -41,6 +41,7 @@ Because you choose which one you want to print, the total cost depends on which 
 | Main Box (6x2mm Magnets) (175g) | $8.75 | None | Calculated via Printing Legion ($50/kg)
 | Normal Lid (6x2mm Magnets) (48g) | $2.40 | None | Calculated via Printing Legion ($50/kg)
 | Grated Lid (6x2mm Magnets) (52g) | $2.60 | None | Calculated via Printing Legion ($50/kg)
+| Targets (48g) | $2.40 | None | Calculated via Printing Legion ($50/kg)
 
 
 
