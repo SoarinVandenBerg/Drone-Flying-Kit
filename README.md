@@ -15,19 +15,19 @@ I used Fusion360 to make this model, and the only problem that arose was that I 
 -A bunch of superglue\
 -(8x) 6x2 or 3x2mm magnets
 
-### How to figure out what parts you want to print:
+## How to figure out what parts you want to print:
 Printing is pretty straightforward, just pick if you want a grated lid (easier to land the drone on, and see in the box), or a normal one. Then pick if you want to print the 3x2mm or 6x2mm magnet version, and print out the two parts!
 
 Here's an example of the one I made!
 ![Drone Box](drone-box.png)
 
-### Print the parts with these settings:
+## Print the parts with these settings:
 -A nozzle size of 0.4 or smaller\
 -Infill of 10% or higher\
 -No supports\
 -Make sure the holes are facing up
 
-### Bill of Materials with Modular Pricing
+## Bill of Materials with Modular Pricing
 Because you choose which one you want to print, the total cost depends on which model you choose.
 
 | Item | Amount (Per Piece) | Link | Note |
